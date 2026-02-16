@@ -52,7 +52,7 @@ retrospective-improvement/
 - `skills/retrospective-improvement/SKILL.md`: core skill definition and operating procedure (English)
 
 ### License
-Add `LICENSE` as needed for your publication target.
+MIT License. See `LICENSE`.
 
 ---
 
@@ -106,5 +106,5 @@ retrospective-improvement/
 - `skills/retrospective-improvement/SKILL.md`: スキル本体（英語）
 
 ### ライセンス
-公開先に合わせて `LICENSE` を追加してください。
+MIT License（`LICENSE` を参照）。
 
