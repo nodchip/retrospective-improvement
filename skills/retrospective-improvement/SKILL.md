@@ -7,8 +7,8 @@ description: Use when recurring work mistakes must be documented and improvement
 
 ## Overview
 This skill turns recurring operational mistakes into concrete prevention rules based on evidence (logs, reproduction steps, and failure conditions), then separates and applies them correctly to:
-- User-specific AGENTS.md (for cross-project rules), for example `C:\Users\nodchip\.codex\AGENTS.md`
-- Project-specific AGENTS.md (for technology/environment-specific rules), for example `C:\Users\nodchip\git\QMAClone\AGENTS.md`
+- User-specific AGENTS.md (for cross-project rules), for example `<HOME>/.codex/AGENTS.md`
+- Project-specific AGENTS.md (for technology/environment-specific rules), for example `<PROJECT_ROOT>/AGENTS.md`
 
 ## When to Use
 - The same work mistake has happened multiple times
