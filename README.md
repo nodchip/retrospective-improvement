@@ -1,13 +1,13 @@
 # retrospective-improvement
 
-Evidence-driven retrospective skill for separating recurrence-prevention rules into user-wide and project-specific `AGENTS.md` scopes.
+Evidence-driven retrospective skill for separating recurrence-prevention rules into user-wide and project policy file scopes (`AGENTS.md` or `CLAUDE.md`).
 
 ## English
 
 ### Overview
 `retrospective-improvement` converts recurring operational mistakes into concrete rules, then applies them in the correct scope:
-- User-wide `AGENTS.md`: rules valid across all projects
-- Project `AGENTS.md`: rules tied to a specific tech stack or environment
+- User-wide policy file (`AGENTS.md` for Codex / `CLAUDE.md` for Claude Code): rules valid across all projects
+- Project policy file (`AGENTS.md` or `CLAUDE.md`): rules tied to a specific tech stack or environment
 
 ### Key Features
 - Converts mistakes into executable rules (`order`, `checkpoints`, `completion criteria`)
@@ -16,9 +16,19 @@ Evidence-driven retrospective skill for separating recurrence-prevention rules i
 - Enforces evidence-first updates (logs, status codes, failed commands, reproduction conditions)
 
 ### Installation
-1. For automated setup, use `.codex/INSTALL.md`.
-2. Or install manually by copying `skills/retrospective-improvement` to `~/.codex/skills/retrospective-improvement`.
-3. Ensure your coding agent can load local skills from your Codex skill path.
+Installation differs by platform. This repository includes Codex-oriented installation instructions.
+
+#### Codex
+Tell Codex:
+
+```text
+Fetch and follow instructions from https://raw.githubusercontent.com/nodchip/retrospective-improvement/refs/heads/main/.codex/INSTALL.md
+```
+
+Replace `nodchip` with your GitHub account or organization.
+
+#### Manual installation
+Copy `skills/retrospective-improvement` to `~/.codex/skills/retrospective-improvement`.
 
 ### Usage
 1. Identify recurring failures from real work history.
@@ -50,8 +60,8 @@ Add `LICENSE` as needed for your publication target.
 
 ### 概要
 `retrospective-improvement` は、繰り返し発生する作業ミスを実行可能な再発防止ルールへ変換し、以下のスコープに正しく分離して反映するためのスキルです。
-- ユーザー共通 `AGENTS.md`: 全プロジェクト共通で有効な運用ルール
-- プロジェクト固有 `AGENTS.md`: 技術構成や環境に依存するルール
+- ユーザー共通ポリシーファイル（Codex は `AGENTS.md`、Claude Code は `CLAUDE.md`）: 全プロジェクト共通で有効な運用ルール
+- プロジェクト固有ポリシーファイル（`AGENTS.md` または `CLAUDE.md`）: 技術構成や環境に依存するルール
 
 ### 主な特徴
 - ミスを「実行順・確認点・完了条件」に落とし込む
@@ -60,9 +70,19 @@ Add `LICENSE` as needed for your publication target.
 - ログや失敗コマンドなどの証拠に基づいて更新する
 
 ### インストール
-1. 自動導入を行う場合は `.codex/INSTALL.md` を利用します。
-2. 手動導入の場合は `skills/retrospective-improvement` を `~/.codex/skills/retrospective-improvement` にコピーします。
-3. Codex のローカルスキル読込対象に含まれていることを確認します。
+インストール方法はプラットフォームごとに異なります。このリポジトリでは Codex 向け手順を用意しています。
+
+#### Codex
+Codex に次の指示を出してください。
+
+```text
+Fetch and follow instructions from https://raw.githubusercontent.com/nodchip/retrospective-improvement/refs/heads/main/.codex/INSTALL.md
+```
+
+`nodchip` は公開先の GitHub ユーザー名または組織名に置き換えてください。
+
+#### 手動インストール
+`skills/retrospective-improvement` を `~/.codex/skills/retrospective-improvement` にコピーします。
 
 ### 使い方
 1. 実作業で再発している失敗を洗い出します。
@@ -87,3 +107,4 @@ retrospective-improvement/
 
 ### ライセンス
 公開先に合わせて `LICENSE` を追加してください。
+

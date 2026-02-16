@@ -1,18 +1,18 @@
 ---
 name: retrospective-improvement
-description: Use when recurring work mistakes must be documented and improvements need to be split into user-specific vs project-specific AGENTS.md without mixing scope.
+description: Use when recurring work mistakes must be documented and improvements need to be split between user-wide and project policy files (AGENTS.md or CLAUDE.md) without mixing scope.
 ---
 
 # Retrospective Improvement
 
 ## Overview
 This skill turns recurring operational mistakes into concrete prevention rules based on evidence (logs, reproduction steps, and failure conditions), then separates and applies them correctly to:
-- User-specific AGENTS.md (for cross-project rules), for example `<HOME>/.codex/AGENTS.md`
-- Project-specific AGENTS.md (for technology/environment-specific rules), for example `<PROJECT_ROOT>/AGENTS.md`
+- User-wide policy file (`AGENTS.md` for Codex, `CLAUDE.md` for Claude Code), for example `<HOME>/.codex/AGENTS.md` or `<HOME>/.claude/CLAUDE.md`
+- Project policy file (`AGENTS.md` or `CLAUDE.md` in the project root), for example `<PROJECT_ROOT>/AGENTS.md` or `<PROJECT_ROOT>/CLAUDE.md`
 
 ## When to Use
 - The same work mistake has happened multiple times
-- AGENTS.md has growing duplication, mixed scopes, or vague language
+- Policy files (`AGENTS.md`/`CLAUDE.md`) have growing duplication, mixed scopes, or vague language
 - Common rules and project-specific rules are mixed together
 - Completion reports do not consistently include verification steps
 
@@ -24,8 +24,8 @@ Do not use when:
 1. List each mistake: event / impact / reproduction condition / signal.
 2. Convert improvements into operations: not "be careful," but "execution order / checkpoints / completion criteria."
 3. Separate scopes.
-- User-specific AGENTS.md: rules valid across all projects (execution order, change control, verification reporting, encoding).
-- Project AGENTS.md: rules valid only for that project stack (for example GWT, Jetty/Tomcat, WebSocket, deployment procedure).
+- User-wide policy file: rules valid across all projects (execution order, change control, verification reporting, encoding).
+- Project policy file: rules valid only for that project stack (for example GWT, Jetty/Tomcat, WebSocket, deployment procedure).
 4. Integrate updates into existing categories. Do not create "additional retrospective" time-series headings.
 5. If no suitable category exists, create a new category first, then place the rule.
 6. Clean up: remove duplicates, merge equivalent rules, and simplify verbose wording.
@@ -45,12 +45,12 @@ Do not use when:
 ### 3) Editing Rules During Consolidation
 - Merge equivalent rules into one location
 - Combine prohibitions with the same intent into a single section
-- Move environment-specific rules to project AGENTS.md
-- Move general rules to user-specific AGENTS.md
+- Move environment-specific rules to the project policy file (`AGENTS.md`/`CLAUDE.md`)
+- Move general rules to the user-wide policy file (`AGENTS.md`/`CLAUDE.md`)
 - Do not add time-series headings such as `## Additional Retrospective (YYYY-MM-DD)`
 - Integrate retrospective outcomes into permanent sections such as "recurrence prevention rules by category"
 - If no existing category fits, create a new one instead of forcing a mismatch
-- Avoid duplicated statements with the same meaning across user and project AGENTS.md files
+- Avoid duplicated statements with the same meaning across user and project policy files
 
 ## Common Rationalizations
 | Excuse | Reality |
@@ -61,7 +61,7 @@ Do not use when:
 
 ## Common Mistakes
 - Adding rules without a concrete failure case, making them symbolic only
-- Writing project-specific incident handling in user-specific AGENTS.md
+- Writing project-specific incident handling in user-wide policy files
 - Using "check it" with no completion criteria
 - Skipping encoding/BOM checks and corrupting diffs
 
